@@ -1,0 +1,15 @@
+import Catar.*
+
+describe "Se testea el comportamiento de la calificacion otorgada por un Pastelero" {
+    const zoe = new Cocinero(especialidad = new Pastelero(nivelDulzorDeseado = 100))
+	
+	test "Un pastelero califica bien sin pasarse del máximo" {
+		const vigilante = new Postre(colores = 2)
+		assert.equals(6, zoe.calificacionPara(vigilante))
+	}
+	
+	test "Un pastelero califica sin pasar del máximo" {
+		const fideosConTuco = new Principal(esBonito = false, cantAzucar = 9999)
+		assert.equals(10, zoe.calificacionPara(fideosConTuco))
+	}
+}
